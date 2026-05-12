@@ -1,0 +1,420 @@
+{
+  "project": "Rock's Burger",
+  "generatedAt": "2026-05-12T17:25:37.333Z",
+  "assets": [
+    {
+      "name": "1- Variações de logo composta - Efeito Ferro.svg",
+      "title": "1- Variações de logo composta - Efeito Ferro",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/1-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Efeito%20Ferro.svg",
+      "size": 1061320,
+      "sizeLabel": "1.01 MB",
+      "updatedAt": "2026-05-12T16:15:00.507Z"
+    },
+    {
+      "name": "2- Variações de logo composta - Branco_Amarelo.svg",
+      "title": "2- Variações de logo composta - Branco_Amarelo",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/2-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Branco_Amarelo.svg",
+      "size": 51481,
+      "sizeLabel": "50.3 KB",
+      "updatedAt": "2026-05-12T16:15:00.539Z"
+    },
+    {
+      "name": "3- Variações de logo composta - Branco_Vermelha.svg",
+      "title": "3- Variações de logo composta - Branco_Vermelha",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/3-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Branco_Vermelha.svg",
+      "size": 51795,
+      "sizeLabel": "50.6 KB",
+      "updatedAt": "2026-05-12T16:15:00.556Z"
+    },
+    {
+      "name": "4- Variações de logo composta - Branco.svg",
+      "title": "4- Variações de logo composta - Branco",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/4-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Branco.svg",
+      "size": 51795,
+      "sizeLabel": "50.6 KB",
+      "updatedAt": "2026-05-12T16:15:00.566Z"
+    },
+    {
+      "name": "5- Variações de logo composta - Cinza_Amarelo.svg",
+      "title": "5- Variações de logo composta - Cinza_Amarelo",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/5-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Cinza_Amarelo.svg",
+      "size": 51521,
+      "sizeLabel": "50.3 KB",
+      "updatedAt": "2026-05-12T16:15:00.576Z"
+    },
+    {
+      "name": "6- Variações de logo composta - Cinza_Vermelho.svg",
+      "title": "6- Variações de logo composta - Cinza_Vermelho",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/6-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Cinza_Vermelho.svg",
+      "size": 51795,
+      "sizeLabel": "50.6 KB",
+      "updatedAt": "2026-05-12T16:15:00.586Z"
+    },
+    {
+      "name": "7- Variações de logo composta - Cinza.svg",
+      "title": "7- Variações de logo composta - Cinza",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/7-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Cinza.svg",
+      "size": 51521,
+      "sizeLabel": "50.3 KB",
+      "updatedAt": "2026-05-12T16:15:00.596Z"
+    },
+    {
+      "name": "8- Variações de logo simples - Efeito Ferro.svg",
+      "title": "8- Variações de logo simples - Efeito Ferro",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/8-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Efeito%20Ferro.svg",
+      "size": 655658,
+      "sizeLabel": "640.3 KB",
+      "updatedAt": "2026-05-12T16:15:00.613Z"
+    },
+    {
+      "name": "9- Variações de logo simples - Branco_Amarelo.svg",
+      "title": "9- Variações de logo simples - Branco_Amarelo",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/9-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Branco_Amarelo.svg",
+      "size": 21600,
+      "sizeLabel": "21.1 KB",
+      "updatedAt": "2026-05-12T16:15:00.623Z"
+    },
+    {
+      "name": "10- Variações de logo simples - Branco_Vermelho.svg",
+      "title": "10- Variações de logo simples - Branco_Vermelho",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/10-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Branco_Vermelho.svg",
+      "size": 21600,
+      "sizeLabel": "21.1 KB",
+      "updatedAt": "2026-05-12T16:15:00.632Z"
+    },
+    {
+      "name": "11- Variações de logo simples - Branco.svg",
+      "title": "11- Variações de logo simples - Branco",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/11-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Branco.svg",
+      "size": 21686,
+      "sizeLabel": "21.2 KB",
+      "updatedAt": "2026-05-12T16:15:00.642Z"
+    },
+    {
+      "name": "12- Variações de logo simples - Cinza_Amarelo.svg",
+      "title": "12- Variações de logo simples - Cinza_Amarelo",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/12-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Cinza_Amarelo.svg",
+      "size": 21600,
+      "sizeLabel": "21.1 KB",
+      "updatedAt": "2026-05-12T16:15:00.652Z"
+    },
+    {
+      "name": "13- Variações de logo simples - Cinza_Vermelho.svg",
+      "title": "13- Variações de logo simples - Cinza_Vermelho",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/13-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Cinza_Vermelho.svg",
+      "size": 21600,
+      "sizeLabel": "21.1 KB",
+      "updatedAt": "2026-05-12T16:15:00.660Z"
+    },
+    {
+      "name": "14- Variações de logo simples - Cinza.svg",
+      "title": "14- Variações de logo simples - Cinza",
+      "type": "svg",
+      "folder": "assets\\svg\\logos",
+      "path": "assets/svg/logos/14-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Cinza.svg",
+      "size": 21668,
+      "sizeLabel": "21.2 KB",
+      "updatedAt": "2026-05-12T16:15:00.670Z"
+    },
+    {
+      "name": "1- Variações de logo composta - Efeito Ferro.png",
+      "title": "1- Variações de logo composta - Efeito Ferro",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/1-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Efeito%20Ferro.png",
+      "size": 1802460,
+      "sizeLabel": "1.72 MB",
+      "updatedAt": "2026-05-12T16:15:54.531Z"
+    },
+    {
+      "name": "2- Variações de logo composta - Branco_Amarelo.png",
+      "title": "2- Variações de logo composta - Branco_Amarelo",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/2-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Branco_Amarelo.png",
+      "size": 287898,
+      "sizeLabel": "281.2 KB",
+      "updatedAt": "2026-05-12T16:15:54.550Z"
+    },
+    {
+      "name": "3- Variações de logo composta - Branco_Vermelha.png",
+      "title": "3- Variações de logo composta - Branco_Vermelha",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/3-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Branco_Vermelha.png",
+      "size": 286006,
+      "sizeLabel": "279.3 KB",
+      "updatedAt": "2026-05-12T16:15:54.562Z"
+    },
+    {
+      "name": "4- Variações de logo composta - Branco.png",
+      "title": "4- Variações de logo composta - Branco",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/4-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Branco.png",
+      "size": 272799,
+      "sizeLabel": "266.4 KB",
+      "updatedAt": "2026-05-12T16:15:54.573Z"
+    },
+    {
+      "name": "5- Variações de logo composta - Cinza_Amarelo.png",
+      "title": "5- Variações de logo composta - Cinza_Amarelo",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/5-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Cinza_Amarelo.png",
+      "size": 336219,
+      "sizeLabel": "328.3 KB",
+      "updatedAt": "2026-05-12T16:15:54.585Z"
+    },
+    {
+      "name": "6- Variações de logo composta - Cinza_Vermelho.png",
+      "title": "6- Variações de logo composta - Cinza_Vermelho",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/6-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Cinza_Vermelho.png",
+      "size": 333752,
+      "sizeLabel": "325.9 KB",
+      "updatedAt": "2026-05-12T16:15:54.597Z"
+    },
+    {
+      "name": "7- Variações de logo composta - Cinza.png",
+      "title": "7- Variações de logo composta - Cinza",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/7-%20Varia%C3%A7%C3%B5es%20de%20logo%20composta%20-%20Cinza.png",
+      "size": 324122,
+      "sizeLabel": "316.5 KB",
+      "updatedAt": "2026-05-12T16:15:54.609Z"
+    },
+    {
+      "name": "8- Variações de logo simples - Efeito Ferro.png",
+      "title": "8- Variações de logo simples - Efeito Ferro",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/8-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Efeito%20Ferro.png",
+      "size": 869624,
+      "sizeLabel": "849.2 KB",
+      "updatedAt": "2026-05-12T16:15:54.627Z"
+    },
+    {
+      "name": "9- Variações de logo simples - Branco_Amarelo.png",
+      "title": "9- Variações de logo simples - Branco_Amarelo",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/9-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Branco_Amarelo.png",
+      "size": 137397,
+      "sizeLabel": "134.2 KB",
+      "updatedAt": "2026-05-12T16:15:54.638Z"
+    },
+    {
+      "name": "10- Variações de logo simples - Branco_Vermelho.png",
+      "title": "10- Variações de logo simples - Branco_Vermelho",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/10-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Branco_Vermelho.png",
+      "size": 135453,
+      "sizeLabel": "132.3 KB",
+      "updatedAt": "2026-05-12T16:15:54.648Z"
+    },
+    {
+      "name": "11- Variações de logo simples - Branco.png",
+      "title": "11- Variações de logo simples - Branco",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/11-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Branco.png",
+      "size": 123797,
+      "sizeLabel": "120.9 KB",
+      "updatedAt": "2026-05-12T16:15:54.658Z"
+    },
+    {
+      "name": "12- Variações de logo simples - Cinza_Amarelo.png",
+      "title": "12- Variações de logo simples - Cinza_Amarelo",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/12-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Cinza_Amarelo.png",
+      "size": 153652,
+      "sizeLabel": "150.1 KB",
+      "updatedAt": "2026-05-12T16:15:54.668Z"
+    },
+    {
+      "name": "13- Variações de logo simples - Cinza_Vermelho.png",
+      "title": "13- Variações de logo simples - Cinza_Vermelho",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/13-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Cinza_Vermelho.png",
+      "size": 151968,
+      "sizeLabel": "148.4 KB",
+      "updatedAt": "2026-05-12T16:15:54.679Z"
+    },
+    {
+      "name": "14- Variações de logo simples - Cinza.png",
+      "title": "14- Variações de logo simples - Cinza",
+      "type": "png",
+      "folder": "assets\\png\\logos",
+      "path": "assets/png/logos/14-%20Varia%C3%A7%C3%B5es%20de%20logo%20simples%20-%20Cinza.png",
+      "size": 144100,
+      "sizeLabel": "140.7 KB",
+      "updatedAt": "2026-05-12T16:15:54.690Z"
+    },
+    {
+      "name": "1- Foto Perfil.png",
+      "title": "1- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/1-%20Foto%20Perfil.png",
+      "size": 735528,
+      "sizeLabel": "718.3 KB",
+      "updatedAt": "2026-05-12T16:16:55.772Z"
+    },
+    {
+      "name": "2- Foto Perfil.png",
+      "title": "2- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/2-%20Foto%20Perfil.png",
+      "size": 1171216,
+      "sizeLabel": "1.12 MB",
+      "updatedAt": "2026-05-12T16:16:55.798Z"
+    },
+    {
+      "name": "3- Foto Perfil.png",
+      "title": "3- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/3-%20Foto%20Perfil.png",
+      "size": 636336,
+      "sizeLabel": "621.4 KB",
+      "updatedAt": "2026-05-12T16:16:55.813Z"
+    },
+    {
+      "name": "4- Foto Perfil.png",
+      "title": "4- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/4-%20Foto%20Perfil.png",
+      "size": 103399,
+      "sizeLabel": "101.0 KB",
+      "updatedAt": "2026-05-12T16:16:55.824Z"
+    },
+    {
+      "name": "5- Foto Perfil.png",
+      "title": "5- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/5-%20Foto%20Perfil.png",
+      "size": 304091,
+      "sizeLabel": "297.0 KB",
+      "updatedAt": "2026-05-12T16:16:55.838Z"
+    },
+    {
+      "name": "6- Foto Perfil.png",
+      "title": "6- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/6-%20Foto%20Perfil.png",
+      "size": 911929,
+      "sizeLabel": "890.6 KB",
+      "updatedAt": "2026-05-12T16:16:55.855Z"
+    },
+    {
+      "name": "7- Foto Perfil.png",
+      "title": "7- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/7-%20Foto%20Perfil.png",
+      "size": 249940,
+      "sizeLabel": "244.1 KB",
+      "updatedAt": "2026-05-12T16:16:55.867Z"
+    },
+    {
+      "name": "8- Foto Perfil.png",
+      "title": "8- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/8-%20Foto%20Perfil.png",
+      "size": 866426,
+      "sizeLabel": "846.1 KB",
+      "updatedAt": "2026-05-12T16:16:55.883Z"
+    },
+    {
+      "name": "9- Foto Perfil.png",
+      "title": "9- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/9-%20Foto%20Perfil.png",
+      "size": 50491,
+      "sizeLabel": "49.3 KB",
+      "updatedAt": "2026-05-12T16:16:55.894Z"
+    },
+    {
+      "name": "10- Foto Perfil.png",
+      "title": "10- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/10-%20Foto%20Perfil.png",
+      "size": 50672,
+      "sizeLabel": "49.5 KB",
+      "updatedAt": "2026-05-12T16:16:55.903Z"
+    },
+    {
+      "name": "11- Foto Perfil.png",
+      "title": "11- Foto Perfil",
+      "type": "png",
+      "folder": "assets\\png\\perfil",
+      "path": "assets/png/perfil/11-%20Foto%20Perfil.png",
+      "size": 52015,
+      "sizeLabel": "50.8 KB",
+      "updatedAt": "2026-05-12T16:16:55.914Z"
+    },
+    {
+      "name": "Rock's Burger - Modelo 3D 1.glb",
+      "title": "Rock's Burger - Modelo 3D 1",
+      "type": "glb",
+      "folder": "Google Drive",
+      "path": "https://drive.google.com/file/d/1F3wjxhrcfP-DlMViEuqIRL72DvHOL22_/view?usp=sharing",
+      "previewUrl": "https://drive.google.com/uc?export=download&id=1F3wjxhrcfP-DlMViEuqIRL72DvHOL22_",
+      "size": 0,
+      "sizeLabel": "Arquivo pesado",
+      "external": true,
+      "updatedAt": null
+    },
+    {
+      "name": "Rock's Burger - Modelo 3D 2.glb",
+      "title": "Rock's Burger - Modelo 3D 2",
+      "type": "glb",
+      "folder": "Google Drive",
+      "path": "https://drive.google.com/file/d/1s-r_k3HcLHRahj-DkLtu4FgAX6i_Scyk/view?usp=sharing",
+      "previewUrl": "https://drive.google.com/uc?export=download&id=1s-r_k3HcLHRahj-DkLtu4FgAX6i_Scyk",
+      "size": 0,
+      "sizeLabel": "Arquivo pesado",
+      "external": true,
+      "updatedAt": null
+    }
+  ]
+}

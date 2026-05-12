@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Biblioteca de arquivos da marca Rock's Burger com previews e downloads por tipo."
+    />
+    <title>Rock's Burger | Assets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <img
+        class="header-logo"
+        src="assets/site/header-logo.png"
+        alt="Rock's Burger"
+      />
+    </header>
+
+    <main class="shell">
+      <section class="summary-band" aria-labelledby="summary-title">
+        <div>
+          <p class="eyebrow">Assets organizados</p>
+          <h2 id="summary-title">Previews e downloads individuais</h2>
+        </div>
+        <div class="stats-grid" id="stats"></div>
+      </section>
+
+      <section class="toolbar" aria-label="Filtros">
+        <div class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Buscar por nome, pasta ou tipo..." />
+        </div>
+        <div class="segment-control" role="tablist" aria-label="Tipo de arquivo">
+          <button class="segment active" type="button" data-filter="all">Todos</button>
+          <button class="segment" type="button" data-filter="svg">SVG</button>
+          <button class="segment" type="button" data-filter="png">PNG</button>
+          <button class="segment" type="button" data-filter="glb">GLB</button>
+        </div>
+      </section>
+
+      <div id="sections" class="sections"></div>
+    </main>
+  </body>
+</html>

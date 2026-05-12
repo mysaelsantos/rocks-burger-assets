@@ -1,0 +1,13 @@
+{
+  "name": "rocks-burger-assets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-manifest.mjs",
+    "dev": "node scripts/generate-manifest.mjs && npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
